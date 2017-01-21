@@ -10,3 +10,7 @@ https://github.com/synox/openweathermap-spark-lib
 or
 https://github.com/toksinho/wunderground-cpp-wrapper
 
+MQTT
+https://github.com/eclipse/paho.mqtt.c
+
+
