@@ -15,4 +15,7 @@ https://github.com/eclipse/paho.mqtt.c
 
 https://github.com/siedi/rpi-led-mqtt
 
+sudo aptitude install libjsoncpp-dev
+
+
 
